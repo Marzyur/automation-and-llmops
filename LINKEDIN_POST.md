@@ -12,6 +12,8 @@
 
 ✅ **Token Optimization** — Swapped standard JSON for **TOON format** and measured the token savings automatically — because efficiency matters at scale.
 
+![TOON Token Optimization Report](https://github.com/user-attachments/assets/be56a829-be53-4baf-8a5e-909e341c8acd)
+
 ✅ **Clean, Testable Architecture** — Dependency injection throughout, so every component is independently testable and production-ready.
 
 This project is a minimal but complete blueprint for anyone building observable, cost-aware LLM pipelines in production.
