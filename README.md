@@ -48,6 +48,14 @@ Expected behavior:
 - prints answer and evaluation output,
 - sends traces to Langfuse.
 
+## Impact
+
+Real token savings measured on the project dataset:
+
+![TOON Token Optimization Report](https://github.com/user-attachments/assets/be56a829-be53-4baf-8a5e-909e341c8acd)
+
+> **34.63% fewer tokens** — JSON used 205 tokens; TOON reduced that to 134, saving 71 tokens per run.
+
 ## Notes
 
 - `questions.json` may include a UTF-8 BOM; `main.py` handles this via `encoding="utf-8-sig"`.
