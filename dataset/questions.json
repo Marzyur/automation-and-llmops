@@ -1,0 +1,22 @@
+﻿[
+  {
+    "question": "What is Retrieval Augmented Generation?",
+    "expected_keywords": ["retrieval", "documents", "knowledge"]
+  },
+  {
+    "question": "What is Langfuse used for?",
+    "expected_keywords": ["observability", "tracing", "llm"]
+  },
+  {
+    "question": "Why is observability important for LLM applications?",
+    "expected_keywords": ["monitoring", "debugging", "quality"]
+  },
+  {
+    "question": "What is the difference between logging and tracing in LLM systems?",
+    "expected_keywords": ["logs", "spans", "traces"]
+  },
+  {
+    "question": "What metrics are commonly tracked for LLM observability?",
+    "expected_keywords": ["latency", "tokens", "cost"]
+  }
+]
